@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#241c2a" />
+  <title>Наша история</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="hero__glow"></div>
+      <p class="eyebrow">10.04.2026 · наша маленькая вечность</p>
+      <h1>Ты — моё самое красивое <em>«случайно»</em></h1>
+      <p class="hero__lead">За эти 8 месяцев ты стала для меня самым родным человеком.</p>
+      <a class="scroll-link" href="#letter">листай ниже <span>↓</span></a>
+      <button class="music-toggle" type="button" aria-label="Включить музыку">♫ <span>включить музыку</span></button>
+    </section>
+
+    <section class="letter section" id="letter">
+      <div class="section-label">письмо для тебя</div>
+      <div class="letter__card">
+        <p>Моя любимая,</p>
+        <p>за эти 8 месяцев я понял, что красивее твоих глаз не видел ничего. Рядом с тобой даже обычные дни становятся особенными, а каждый наш момент хочется сохранить навсегда.</p>
+        <p>Наш первый совместный Новый год — это ещё одна глава нашей истории. Я хочу, чтобы таких глав у нас было очень-очень много.</p>
+        <p class="signature">Твой человек <span>♥</span></p>
+      </div>
+    </section>
+
+    <section class="memories section">
+      <div class="section-label">наши моменты</div>
+      <div class="gallery">
+        <figure class="photo photo--wide"><img src="photos/IMG_3196.jpg" alt="Романтичный момент" loading="lazy"><figcaption>рядом с тобой</figcaption></figure>
+        <figure class="photo"><img src="photos/IMG_2674.jpg" alt="Зимнее свидание" loading="lazy"><figcaption>даже зимой тепло</figcaption></figure>
+        <figure class="photo"><img src="photos/IMG_2609.jpg" alt="Прогулка вдвоём" loading="lazy"><figcaption>наши прогулки</figcaption></figure>
+        <figure class="photo photo--wide"><img src="photos/IMG_7949.jpg" alt="Путешествие вдвоём" loading="lazy"><figcaption>всё впереди</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="solo section" id="solo">
+      <div class="section-label">только ты</div>
+      <h2>Моя самая<br><em>красивая.</em></h2>
+      <div class="gallery" id="solo-gallery"></div>
+      <div class="letter__card solo-letter">
+        <p>Смотря на тебя, я каждый день понимаю, что ты всё красивее и красивее.</p>
+        <p>Я тебя очень сильно люблю и ценю, моя любимая.</p>
+        <p>Желаю тебе в этом году, чтобы твои цели выполнялись, мечты сбывались, а в новом 27-м году было много позитива и кучу ярких эмоций. Вместе нам горы по колено))</p>
+        <p>Обязательно ломтик куплю тебе, сладкоежка моя любимая. Я тебя очень люблю, зайка моя.</p>
+        <p class="signature">Навсегда твой <span>♥</span></p>
+      </div>
+    </section>
+
+    <section class="finale section">
+      <p class="eyebrow">и это только начало</p>
+      <h2>Спасибо, что ты есть<br><em>у меня.</em></h2>
+      <div class="heart">♥</div>
+      <p class="finale__date">10.04.2026 — навсегда в моём сердце</p>
+    </section>
+  </main>
+  <audio id="song" loop preload="none" src=""></audio>
+  <script src="script.js"></script>
+</body>
+</html>
